@@ -2154,6 +2154,24 @@
     "start": "2026-11-24T10:00:00.000",
     "tier": "digest"
   },
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
+    "digest_sent": false,
+    "end": "2027-02-21T11:00:00.000Z",
+    "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+    "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Kaohsiung 2027",
+    "notified_at": "2026-12-03T17:47:45.289496+00:00",
+    "start": "2027-02-19T09:00:00.000Z",
+    "tier": "digest"
+  },
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": {
+    "digest_sent": false,
+    "end": "2027-02-22T04:00:00.000Z",
+    "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+    "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Los Angeles 2027",
+    "notified_at": "2026-12-03T17:47:45.289514+00:00",
+    "start": "2027-02-20T02:00:00.000Z",
+    "tier": "digest"
+  },
   "ultra-unlock-10th-anniversary-edition": {
     "digest_sent": true,
     "end": "2026-07-27T20:00:00.000",
