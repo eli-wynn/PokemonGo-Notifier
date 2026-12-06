@@ -48,7 +48,7 @@
     "tier": "instant"
   },
   "chingling-hatch-day-2026": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2026-12-26T17:00:00.000",
     "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
     "name": "Chingling Hatch Day",
@@ -689,7 +689,7 @@
   "kyurem-in-5-star-raid-battles-july-2026": {
     "notified_at": "2026-07-09T18:31:05.755522+00:00"
   },
-  "last_digest_sent": "2026-11-29",
+  "last_digest_sent": "2026-12-06",
   "lego-pokemon-go-2026": {
     "digest_sent": true,
     "end": "2026-09-30T23:59:00.000",
@@ -2164,7 +2164,7 @@
     "tier": "digest"
   },
   "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-02-21T11:00:00.000Z",
     "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
     "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Kaohsiung 2027",
@@ -2173,7 +2173,7 @@
     "tier": "digest"
   },
   "ultra-night-pokemon-go-tour-alola-los-angeles-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-02-22T04:00:00.000Z",
     "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
     "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Los Angeles 2027",
