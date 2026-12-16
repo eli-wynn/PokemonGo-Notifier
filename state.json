@@ -188,6 +188,15 @@
     "start": "2026-10-24T14:00:00.000",
     "tier": "digest"
   },
+  "earn-xp-every-day": {
+    "digest_sent": false,
+    "end": "2027-01-03T10:00:00.000",
+    "link": "https://leekduck.com/events/earn-xp-every-day/",
+    "name": "Earn XP Every Day",
+    "notified_at": "2026-12-16T09:05:59.364250+00:00",
+    "start": "2026-12-15T10:00:00.000",
+    "tier": "digest"
+  },
   "eternamax-eternatus-max-battles-2026": {
     "digest_sent": true,
     "end": "2026-11-21T14:00:00.000",
@@ -663,6 +672,15 @@
     "name": "Ho-Oh in 5-star Raid Battles",
     "notified_at": "2026-11-25T03:20:58.043538+00:00",
     "start": "2026-12-16T06:00:00.000",
+    "tier": "digest"
+  },
+  "holiday-gift-timed-research": {
+    "digest_sent": false,
+    "end": "2026-12-28T20:00:00.000",
+    "link": "https://leekduck.com/events/holiday-gift-timed-research/",
+    "name": "Holiday Gift Timed Research",
+    "notified_at": "2026-12-16T09:05:59.364233+00:00",
+    "start": "2026-12-25T00:00:00.000",
     "tier": "digest"
   },
   "into-the-wild-2026": {
