@@ -233,6 +233,15 @@
     "start": "2026-08-08T11:00:00.000",
     "tier": "digest"
   },
+  "froslass-super-mega-raid-day-2027": {
+    "digest_sent": true,
+    "end": "2027-01-09T17:00:00.000",
+    "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+    "name": "Froslass Super Mega Raid Day",
+    "notified_at": "2026-12-18T03:54:14.152619+00:00",
+    "start": "2027-01-09T14:00:00.000",
+    "tier": "instant"
+  },
   "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition": {
     "digest_sent": true,
     "end": "2027-01-12T21:00:00.000Z",
