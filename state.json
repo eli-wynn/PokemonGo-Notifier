@@ -189,7 +189,7 @@
     "tier": "digest"
   },
   "earn-xp-every-day": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-03T10:00:00.000",
     "link": "https://leekduck.com/events/earn-xp-every-day/",
     "name": "Earn XP Every Day",
@@ -513,7 +513,7 @@
     "tier": "digest"
   },
   "gigantamax-inteleon-max-battle-day-makeup": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-17T17:00:00.000",
     "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
     "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
@@ -567,7 +567,7 @@
     "tier": "digest"
   },
   "go-pass-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-02-02T10:00:00.000",
     "link": "https://leekduck.com/events/go-pass-january-2027/",
     "name": "GO Pass: January",
@@ -615,7 +615,7 @@
     "tier": "digest"
   },
   "gone-fishing-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-25T20:00:00.000",
     "link": "https://leekduck.com/events/gone-fishing-2027/",
     "name": "Gone Fishing",
@@ -702,7 +702,7 @@
     "tier": "digest"
   },
   "holiday-gift-timed-research": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2026-12-28T20:00:00.000",
     "link": "https://leekduck.com/events/holiday-gift-timed-research/",
     "name": "Holiday Gift Timed Research",
@@ -743,7 +743,7 @@
   "kyurem-in-5-star-raid-battles-july-2026": {
     "notified_at": "2026-07-09T18:31:05.755522+00:00"
   },
-  "last_digest_sent": "2026-12-13",
+  "last_digest_sent": "2026-12-20",
   "lego-pokemon-go-2026": {
     "digest_sent": true,
     "end": "2026-09-30T23:59:00.000",
@@ -1006,7 +1006,7 @@
     "tier": "digest"
   },
   "max-mondays-2027-01-04": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-04T21:00:00.000",
     "link": "https://leekduck.com/events/max-mondays-2027-01-04/",
     "name": "Dynamax Roggenrola during Max Monday",
@@ -1015,7 +1015,7 @@
     "tier": "digest"
   },
   "max-mondays-2027-01-11": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-11T21:00:00.000",
     "link": "https://leekduck.com/events/max-mondays-2027-01-11/",
     "name": "Dynamax Slowpoke during Max Monday",
@@ -1024,7 +1024,7 @@
     "tier": "digest"
   },
   "max-mondays-2027-01-18": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-18T21:00:00.000",
     "link": "https://leekduck.com/events/max-mondays-2027-01-18/",
     "name": "Dynamax Mareanie during Max Monday",
@@ -1033,7 +1033,7 @@
     "tier": "digest"
   },
   "max-mondays-2027-01-25": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-25T21:00:00.000",
     "link": "https://leekduck.com/events/max-mondays-2027-01-25/",
     "name": "Dynamax Trapinch during Max Monday",
@@ -1162,7 +1162,7 @@
     "tier": "digest"
   },
   "mega-latias-in-mega-raids-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-19T22:00:00.000",
     "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
     "name": "Mega Latias in Mega Raids",
@@ -1171,7 +1171,7 @@
     "tier": "digest"
   },
   "mega-latios-in-mega-raids-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-12T22:00:00.000",
     "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
     "name": "Mega Latios in Mega Raids",
@@ -1192,7 +1192,7 @@
     "tier": "digest"
   },
   "mega-mawile-in-mega-raids-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-26T22:00:00.000",
     "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
     "name": "Mega Mawile in Mega Raids",
@@ -1261,7 +1261,7 @@
     "tier": "digest"
   },
   "mega-steelix-in-mega-raids-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-02-02T22:00:00.000",
     "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
     "name": "Mega Steelix in Mega Raids",
@@ -1846,7 +1846,7 @@
     "tier": "digest"
   },
   "pokemonspotlighthour2027-01-07": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-07T19:00:00.000",
     "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
     "name": "Machop Spotlight Hour",
@@ -1855,7 +1855,7 @@
     "tier": "digest"
   },
   "pokemonspotlighthour2027-01-14": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-14T19:00:00.000",
     "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
     "name": "Shroomish Spotlight Hour",
@@ -1864,7 +1864,7 @@
     "tier": "digest"
   },
   "pokemonspotlighthour2027-01-21": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-21T19:00:00.000",
     "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
     "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
@@ -1873,7 +1873,7 @@
     "tier": "digest"
   },
   "pokemonspotlighthour2027-01-28": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-28T19:00:00.000",
     "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
     "name": "Stunky Spotlight Hour",
@@ -2104,7 +2104,7 @@
     "tier": "digest"
   },
   "raidhour20270106": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-06T19:00:00.000",
     "link": "https://leekduck.com/events/raidhour20270106/",
     "name": "Mega Latios Raid Hour",
@@ -2113,7 +2113,7 @@
     "tier": "digest"
   },
   "raidhour20270113": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-13T19:00:00.000",
     "link": "https://leekduck.com/events/raidhour20270113/",
     "name": "Mega Latias Raid Hour",
@@ -2122,7 +2122,7 @@
     "tier": "digest"
   },
   "raidhour20270120": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-20T19:00:00.000",
     "link": "https://leekduck.com/events/raidhour20270120/",
     "name": "Raikou, Entei, and Suicune Raid Hour",
@@ -2131,7 +2131,7 @@
     "tier": "digest"
   },
   "raidhour20270127": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-27T19:00:00.000",
     "link": "https://leekduck.com/events/raidhour20270127/",
     "name": "Reshiram Raid Hour",
@@ -2140,7 +2140,7 @@
     "tier": "digest"
   },
   "raikou-entei-suicune-in-5-star-raid-battles-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-26T22:00:00.000",
     "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
     "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
@@ -2167,7 +2167,7 @@
     "tier": "digest"
   },
   "reshiram-in-5-star-raid-battles-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-02-02T22:00:00.000",
     "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
     "name": "Reshiram in 5-star Raid Battles",
@@ -2245,7 +2245,7 @@
     "tier": "digest"
   },
   "shadow-palkia-in-shadow-raids-january-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-02-02T22:00:00.000",
     "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
     "name": "Shadow Palkia in Shadow Raids",
@@ -2479,7 +2479,7 @@
     "tier": "digest"
   },
   "winter-marathon-warming-up-2027": {
-    "digest_sent": false,
+    "digest_sent": true,
     "end": "2027-01-11T20:00:00.000",
     "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
     "name": "Winter Marathon: Warming Up",
